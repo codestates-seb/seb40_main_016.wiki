@@ -65,3 +65,28 @@ export default Page;
 **주의 사항:**
 * bg가 false 일땐, 반드시 title이 존재해야합니다.(안그럼 close 버튼이 없습니다.)
 * br가 true 일땐, title이 존재하지 않아도 됩니다.
+
+<br/>
+**사용예시:**
+
+```js
+import Modal from "./components/Modal/Modal";
+import React, { useState } from "react";
+
+function Page() {
+  const [isPopup, setIsPopup] = useState<boolean>(false);
+  const popupHandler = (event: React.MouseEvent<HTMLButtonElement>) => {
+    event.preventDefault();
+    setIsPopup(!isPopup);
+  };
+
+  return (
+    <>
+      <Modal title="제목" bg={true} isOn={isPopup} setIsOn={setIsPopup}>
+        <p>내용</p>
+      </Modal>
+      <button onClick={popupHandler}>팝업</button>
+    </>
+  );
+}
+```
