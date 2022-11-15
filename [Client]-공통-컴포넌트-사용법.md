@@ -64,7 +64,7 @@ export default Page;
 
 **주의 사항:**
 * bg가 false 일땐, 반드시 title이 존재해야합니다.(안그럼 close 버튼이 없습니다.)
-* br가 true 일땐, title이 존재하지 않아도 됩니다.
+* bg가 true 일땐, title이 존재하지 않아도 됩니다.
 
 <br/>
 
