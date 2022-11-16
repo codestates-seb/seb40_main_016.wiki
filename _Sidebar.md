@@ -9,7 +9,7 @@
   <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술스택</a></li>
 </ul>
 
-<h1>🔎 [Client] 공통 컴포넌트 사용법</h1>
+<h1>🔎 공통 컴포넌트 사용법</h1>
 컴포넌트 파일 내의 주석으로 설명이 부족할 경우에 추가 작성합니다.💜
 <br/>
 <br/>
