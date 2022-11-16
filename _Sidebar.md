@@ -1,11 +1,21 @@
-# ☕ 코코아
+<h1>☕ 코코아</h1>
 
-# 📑 문서
+<h1>📑 문서</h1>
+<ul>
+  <li><a href="https://docs.google.com/spreadsheets/d/1gmvqH28FuZbL-A_i6DfNovSWkP8jq7mffPc2gDLDZwE/edit#gid=0">요구사항 정의서</a></li>
+  <li><a href="https://www.figma.com/file/2cQLkYRDo6zWGaK7gZMEPb/%EB%82%B4-%EB%B0%A5%EC%9D%80-%EB%82%B4%EA%B0%80-%EB%B2%88%EB%8B%A4%EB%83%A5?node-id=0%3A1&t=Xa5dWYZKVVejUVIb-0">화면 정의서</a></li>
+  <li><a href="https://www.figma.com/file/mvDzExmm7j5hxxjM71I4nO/%EB%A9%94%EC%9D%B8-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8_%EC%9C%A0%EC%A0%80-%ED%94%8C%EB%A1%9C%EC%96%B4?node-id=0%3A1&t=HP7ksPhFiTn7c75D-0">유저플로우</a></li>
+<li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술스택</a></li>
+</ul>
 
-# 📒 데일리 스크럼
+<h1>📒 데일리 스크럼</h1>
 <details>
 <summary>2주차</summary>
-<div markdown="1">      
-[2022년 11월 16일 수요일](https://github.com/codestates-seb/seb40_main_016/wiki/2022%EB%85%84-11%EC%9B%94-16%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC)
+<div markdown="1">
+<ul>
+  <li>
+    <a href="https://github.com/codestates-seb/seb40_main_016/wiki/2022%EB%85%84-11%EC%9B%94-16%EC%9D%BC-%EC%88%98%EC%9A%94%EC%9D%BC">2022년 11월 16일 수요일</a>
+  </li>
+</ul>
 </div>
 </details>
