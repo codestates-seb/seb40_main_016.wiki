@@ -10,8 +10,6 @@
 </ul>
 
 <h1>🔎 공통 컴포넌트 사용법</h1>
-<br/>
-<br/>
 <ul>
   <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%F0%9F%96%BC-Modal-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">🖼 Modal 컴포넌트</a></li>
   <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%F0%9F%93%A6-Container-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">📦 Container 컴포넌트</a></li>
