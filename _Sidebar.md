@@ -9,6 +9,15 @@
   <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D">기술스택</a></li>
 </ul>
 
+<h1>🔎 [Client] 공통 컴포넌트 사용법</h1>
+컴포넌트 파일 내의 주석으로 설명이 부족할 경우에 추가 작성합니다.💜
+<br/>
+<br/>
+<ul>
+  <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%F0%9F%96%BC-Modal-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">🖼 Modal 컴포넌트</a></li>
+  <li><a href="https://github.com/codestates-seb/seb40_main_016/wiki/%F0%9F%93%A6-Container-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8">📦 Container 컴포넌트</a></li>
+</ul>
+
 <h1>📒 데일리 스크럼</h1>
 <details>
 <summary>2주차</summary>
