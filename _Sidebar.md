@@ -38,7 +38,7 @@
 <div markdown="1">
 <ul>
   <li>
-    <a href=""></a>
+    <a href="https://github.com/codestates-seb/seb40_main_016/wiki/2022%EB%85%84-11%EC%9B%94-21%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2022년 11월 21일 월요일</a>
   </li>
 </ul>
 </div>
