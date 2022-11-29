@@ -63,6 +63,9 @@
   <li>
     <a href="https://github.com/codestates-seb/seb40_main_016/wiki/2022%EB%85%84-11%EC%9B%94-28%EC%9D%BC-%EC%9B%94%EC%9A%94%EC%9D%BC">2022년 11월 28일 월요일</a>
   </li>
+  <li>
+    <a href="https://github.com/codestates-seb/seb40_main_016/wiki/2022%EB%85%84-11%EC%9B%94-29%EC%9D%BC-%ED%99%94%EC%9A%94%EC%9D%BC">2022년 11월 29일 화요일</a>
+  </li>
 </ul>
 </div>
 </details>
